@@ -1,0 +1,28 @@
+# CCS / Eclipse build artifacts & local IDE state
+firmware/Debug/
+firmware/Release/
+firmware/.launches/
+firmware/.clangd
+firmware/.metadata/
+*.out
+*.obj
+*.pp
+*.d
+*.map
+*.tmp
+*.bak
+
+# MATLAB / Simulink cache & generated code
+simulation/**/slprj/
+simulation/**/*.slxc
+simulation/**/*.autosave
+simulation/**/*.mex*
+simulation/**/*_codegen/
+
+# PLECS temporary files
+simulation/**/*.plecs~
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
